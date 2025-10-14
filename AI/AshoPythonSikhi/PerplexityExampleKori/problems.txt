@@ -1,0 +1,10 @@
+11. Write a function to check if a number is prime.
+12. Given two lists, return a list of their common elements.
+13. Implement a function to compute the factorial of a number recursively.
+14. Write a program to merge two dictionaries.
+15. Given a list of numbers, return a new list sorted ascending without using sort().
+16. Write a function to find the Fibonacci sequence up to n terms.
+17. Count the frequency of each word in a string.
+18. Implement a basic calculator using functions for add, subtract, multiply and divide.
+19. Find the largest palindrome substring in a given string.
+20. Write a program to read a file and count how many times the word "Python" appears.
